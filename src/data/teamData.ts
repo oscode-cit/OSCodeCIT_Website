@@ -296,7 +296,7 @@ export const departments: Department[] = [
         name: "Jeevanya D",
         role: "Event team member",
         image:
-          "/images/team/members/event-2.jpg",
+          "/images/team/members/event-2.JPG",
           github:"https://github.com/Jeevanya19",
       linkedin:"https://www.linkedin.com/in/jeevanya-devaraj-648348381",
       instagram:"https://www.instagram.com/jeevanyaaa?stkn=YmxtOWhjMnZ0NDBs",
